@@ -45,56 +45,60 @@
 
 **bot.loot.save_unsort** - Сохранять ли весь лут в папку, независимо от того опознан он или нет. Значение по умолчанию - `true`.
 
-**bot.autouse.beer**
+**bot.autouse.beer** - Автоиспользование пива. `Значение по умолчанию - false`.
 
-**bot.autouse.minigame**
+**bot.autouse.minigame** - Автоиспользование мини-игры(бросок кубика). `Значение по умолчанию - false`.
 
-**bot.delay.start.before**
+**bot.delay.start.before** - Задержка перед задачей на старт. `Значение по умолчанию - 3000 мс`.
 
-**bot.delay.start.after**
+**bot.delay.start.after** - Задержка после задачи на старт.`Значение по умолчанию - 5000 мс`.
 
-**bot.delay.waitfish.before**
+**bot.delay.waitfish.before** - Задержка перед задачей по проверке готовы ли мы подсекать рыбу. `Значение по умолчанию - 3000 мс`.
 
-**bot.delay.waitfish.after**
+**bot.delay.waitfish.after** - Задержка после задачи по проверке готовы ли мы подсекать рыбу. `Значение по умолчанию - 0 мс`.
 
-**bot.delay.cutfish.before**
+**bot.delay.cutfish.before** - Задержка перед подсечкой. `Значение по умолчанию - 0 мс`.
 
-**bot.delay.cutfish.after**
+**bot.delay.cutfish.after** - Задержка после подсечки. `Значение по умолчанию - 0 мс`.
 
-**bot.delay.statuscut.before**
+**bot.delay.statuscut.before** - Задержка перед определением статуса подсечки. `Значение по умолчанию - 0 мс`.
 
-**bot.delay.statuscut.after**
+**bot.delay.statuscut.after** - Задержка после определения статуса подсечки. `Значение по умолчанию - 1500 мс`.
 
-**bot.delay.kapcha.before**
+**bot.delay.kapcha.before** - Задержка перед парсингом капчи. `Значение по умолчанию - 0 мс`.
 
-**bot.delay.kapcha.after**
+**bot.delay.kapcha.after** - Задержка после парсинга и ввода капчи. `Значение по умолчанию - 10000 мс`.
 
-**bot.delay.statuskapcha.before**
+**bot.delay.statuskapcha.before** - Задержка перед определением статуса капчи. `Значение по умолчанию - 0 мс`.
 
-**bot.delay.statuskapcha.after**
+**bot.delay.statuskapcha.after** - Задержка после определения статуса капчи.`Значение по умолчанию - 0 мс`.
 
-**bot.delay.filterloot.before**
+**bot.delay.filterloot.before** -  Задержка перед запуском задачи по фильтрации лута. `Значение по умолчанию - 5000 мс`.
 
-**bot.delay.filterloot.after**
+**bot.delay.filterloot.after** - Задержка после фильтрации лута. `Значение по умолчанию - 0 мс`.
 
 ### Оповещения
 
 
-bot.notification.telegram - Включить/выключить оповещения в телеграмм. 
+**bot.notification.telegram** - Включить/выключить оповещения в телеграмм. `Значение по умолчанию - false`.
 
-bot.notification.telegram.key - Ключ идентификации.
+**bot.notification.telegram.key** - Ключ идентификации. `Значение по умолчанию - false`.
 
-**bot.pm.event.coef** - коэффициент для срабатывания. 
+**bot.pm.event.coef** - коэффициент для срабатывания. `Значение по умолчанию - false`.
 
 Выбор возможного действия при получении персонального сообщения:
 
 **bot.pm.event.exitgame** - Выйти из игры. `Значение по умолчанию - false`.
+
 **bot.pm.event.autofish** - Бот отключается, персонаж продолжает ловить рыбу в автоматическом режиме. `Значение по умолчанию - false`.
+
 **bot.pm.event.nothing** - Ничего не делать в случае получения персонального сообщения. `Значение по умолчанию - false`.
 
 ### Атоиспользование слотов
 
 
-**bot.slot.first**
-**bot.slot.first.key**
-**bot.slot.first.delayuse**
+**bot.slot.first** - Включить\выключить автоиспользование слота. `Значение по умолчанию - false`.
+
+**bot.slot.first.key** - Забинденная клавиша, которая будет прожиматься по таймеру. `Значение по умолчанию - 1`.
+
+**bot.slot.first.delayuse**- Интервал для использования. `Значение по умолчанию - 5000`.
