@@ -129,9 +129,10 @@ bot.autouse.exit.touchs | {373,169};{1227,626};{1000,650} | Последоват
 Параметр | Описание | Значение по умолчанию
 ------------ | ------------- | ------------- 
 bot.screen.debug | Включение отладки по всем режимам. | `false`
-bot.screen.debug.waitfish | Инфо по ожидании рыбы. | `false`
-bot.screen.debug.statuscaptcha | Инфо по статусу парсинга капчи   | `false`
+bot.screen.debug.waitfish | Инфо по ожиданию рыбы. | `false`
+bot.screen.debug.statuscaptcha | Инфо по статусу парсинга капчи. | `false`
 bot.screen.debug.statuscut | Инфо по статусу подсечки.  | `false`
 bot.screen.debug.subline | Инфо по подсечке. | `false`
 bot.screen.debug.captcha | Инфо по капче. | `false`
 bot.screen.debug.filterloot | Инфо по лут слотам. | `false`
+bot.screen.debug.pmmessage | Инфо по персональным сообщениям. | `false`
