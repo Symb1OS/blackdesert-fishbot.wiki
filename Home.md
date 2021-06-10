@@ -19,6 +19,6 @@
 
 **Зависимости:**
 - Разрешение экрана 1920x1080 в окне без рамки
-- [JDK 13](https://www.oracle.com/technetwork/java/javase/downloads/jdk13-downloads-5672538.html)
+- [JDK 13](https://jdk.java.net/java-se-ri/13)
 - [Arduino pro micro](https://all-arduino.ru/arduino-micro/#_Arduino_Micro_Arduino_Pro_Micro) (с поддежкой эмуляции клавиатуры и мыши). `(Необязательно)`
 - [Arduino IDE](https://www.arduino.cc/en/main/software)`(Необязательно)`
