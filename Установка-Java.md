@@ -1,4 +1,4 @@
-Для этого переходим на [сайт](https://www.oracle.com/technetwork/java/javase/downloads/jdk13-downloads-5672538.html) производителя, качаем и устанавливаем  версию согласно вашей разрядности системы. 
+Для этого переходим на [сайт](https://jdk.java.net/java-se-ri/13) производителя, качаем и устанавливаем  версию согласно вашей разрядности системы. 
 
 ![java](https://github.com/Symb1OS/blackdesert-fishbot/blob/master/docs/java.jpg)
 
