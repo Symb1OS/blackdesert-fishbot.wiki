@@ -5,6 +5,7 @@
 Далее необходимо добавить переменные окружения.
 
 1) Нажимаем сочетание клавиш `WIN + R`
+
 2) sysdm.cpl
 ![sysdm.cpl](https://github.com/Symb1OS/blackdesert-fishbot/blob/master/docs/winr.jpg)
 
