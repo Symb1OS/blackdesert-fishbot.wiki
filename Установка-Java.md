@@ -14,6 +14,7 @@
 
 
 3) Переменные среды..
+
 ![add](https://github.com/Symb1OS/blackdesert-fishbot/blob/master/docs/add.jpg)
 
 
