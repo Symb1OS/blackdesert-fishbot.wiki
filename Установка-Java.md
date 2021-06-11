@@ -2,4 +2,20 @@
 
 ![java](https://github.com/Symb1OS/blackdesert-fishbot/blob/master/docs/java.jpg)
 
-Так же необходимо добавить переменные окружения для этого воспользуетесь данным [руководством](http://www.fandroid.info/ustanovka-jdk-java-development-kit/).
+Далее необходимо добавить переменные окружения.
+
+1) Нажимаем сочетание клавиш `WIN + R`
+2) sysdm.cpl
+
+![sysdm.cpl](https://github.com/Symb1OS/blackdesert-fishbot/blob/master/docs/winr.jpg)
+
+3)
+![add](https://github.com/Symb1OS/blackdesert-fishbot/blob/master/docs/add.jpg)
+
+4) Добавляем переменную среды `JAVA_HOME`
+![add](https://github.com/Symb1OS/blackdesert-fishbot/blob/master/docs/java_home.jpg)
+
+5) Изменяем переменную `PATH`. Добавляем переменную `%JAVA_HOME\bin%`
+![add](https://github.com/Symb1OS/blackdesert-fishbot/blob/master/docs/path.jpg)
+
+
